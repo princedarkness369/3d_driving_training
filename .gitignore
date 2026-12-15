@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+node_modules/
+dist/
+build/
+.dart_tool/
+frontend_flutter/assets/simulator_3d/*.js
+frontend_flutter/assets/simulator_3d/index.html
+geospatial_pipeline/output/aqaba_osm_raw.json

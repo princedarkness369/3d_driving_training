@@ -1,0 +1,16 @@
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+sqlalchemy[asyncio]>=2.0.35,<2.1
+asyncpg>=0.30
+pydantic[email]>=2.9,<3
+pydantic-settings>=2.5,<3
+passlib[bcrypt]==1.7.4
+# passlib 1.7.4 fails with bcrypt 4.1 and newer
+bcrypt==4.0.1
+pyjwt>=2.9,<3
+python-multipart>=0.0.12
+# Windows has no system time zone database
+tzdata
+# tests
+pytest>=8
+httpx>=0.27

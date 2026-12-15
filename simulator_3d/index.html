@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Driving Track 3D Simulator</title>
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; background: #0F172A; touch-action: none; }
+    canvas { display: block; }
+    #hud, #status { position: fixed; color: #F8FAFC; font: 14px/1.5 system-ui, sans-serif;
+      background: rgba(15, 23, 42, 0.82); border-radius: 8px; padding: 8px 12px; }
+    #hud { top: 8px; left: 8px; white-space: pre; display: none; }
+    #status { top: 50%; left: 50%; transform: translate(-50%, -50%); }
+  </style>
+</head>
+<body>
+  <div id="hud"></div>
+  <div id="status">Loading Aqaba world...</div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

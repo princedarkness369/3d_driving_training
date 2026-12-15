@@ -1,0 +1,14 @@
+{
+  "name": "driving-track-simulator-3d",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/copy_to_flutter.mjs",
+    "preview": "vite preview",
+    "test": "node --test tests/driver_bot.test.js"
+  },
+  "dependencies": { "three": "^0.170.0" },
+  "devDependencies": { "vite": "^6.0.0" }
+}
